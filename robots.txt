@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mega-ott-streaming-hub.officielbenyahya.chatgpt.site/sitemap.xml
